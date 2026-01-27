@@ -1,0 +1,8 @@
+crewai
+openai
+Pillow
+PyGithub
+tweepy
+praw
+requests
+python-wordpress-xmlrpc  # for blog posting
